@@ -2,3 +2,7 @@
 2,Barros,false
 3,Andrade,true
 4,Vinicius,false
+5,André,true
+6,Felipe,true
+7,Freitas,false
+8,Macêdo,false
